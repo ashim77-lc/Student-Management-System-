@@ -1,24 +1,22 @@
 # Student Management System (Python)
 
 ## 📌 Description
-A menu-driven Student Management System built using Python and Object-Oriented Programming (OOP).  
-The system allows users to add students, update marks, and display student details.
+A menu-driven Student Management System built using Python and OOP.
+
+## ⚠️ Note
+This was my first Python project. I have since built a much more 
+advanced version:
+
+👉 [School Management System (Flask + SQLite + Bootstrap)](https://github.com/ashim77-lc/School-Management-System)
+🌐 Live at: [ashimdev.pythonanywhere.com](http://ashimdev.pythonanywhere.com)
 
 ## 🛠 Features
 - Add student with unique roll number
-- Update student marks (0–100 validation)
-- Display student by roll number
+- Update student marks
 - Display all students
-- Clean and user-friendly menu
-
-## 🧠 Concepts Used
-- Object-Oriented Programming (Class & Objects)
-- Dictionary data structure
-- Loops and conditional statements
 - Input validation
 
-## ▶ How to Run
-1. Make sure Python is installed
-2. Run the file:
-   ```bash
-   python student_management.py
+## 🧠 Concepts Used
+- Object-Oriented Programming
+- Dictionary data structure
+- Loops and conditions
