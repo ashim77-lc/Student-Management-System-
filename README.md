@@ -1,14 +1,12 @@
-# Student Management System (Python)
+# Student Management System (Python) 🐍
 
 ## 📌 Description
 A menu-driven Student Management System built using Python and OOP.
 
 ## ⚠️ Note
-This was my first Python project. I have since built a much more 
-advanced version:
+This was my first Python project. I have since built much more advanced projects:
 
-👉 [School Management System (Flask + SQLite + Bootstrap)](https://github.com/ashim77-lc/School-Management-System)
-🌐 Live at:
+👉 [Restaurant Management System](https://github.com/ashim77-lc/Restaurant-Management-System) — Live at [ashimdev.pythonanywhere.com](https://ashimdev.pythonanywhere.com/)
 
 ## 🛠 Features
 - Add student with unique roll number
@@ -20,3 +18,6 @@ advanced version:
 - Object-Oriented Programming
 - Dictionary data structure
 - Loops and conditions
+
+## 👨‍💻 Built by
+Ashim Lamichhane - Computer Engineering Student, Pokhara University
